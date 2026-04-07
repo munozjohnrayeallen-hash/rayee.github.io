@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      text-align: center;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      margin: 0;
+      padding: 0;
+    }
+    .page {
+      display: none;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+    .active {
+      display: flex;
+    }
+    h1 {
+      font-size: 4em;
+      color: #FAEBD7;
+      text-shadow: 2px 2px 5px #000;
+    }
+    button {
+      margin-top: 20px;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 10px;
+      background-color: #ff6f61;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background-color: #ff3b2e;
+    }
+    .card {
+      background: #FAEBD7;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      max-width: 500px;
+      text-align: left;
+      animation: fadeIn 2s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+  <!-- First Page -->
+  <div id="page1" class="page active">
+    <h1>Happy Birthday Jaeyan♥</h1>
+    <button onclick="nextPage()">Open Your Card</button>
+  </div>
+
+  <!-- Card Page -->
+  <div id="page2" class="page">
+    <div class="card">
+      <h2>My Baby ^-^,</h2>
+      <p>
+        ‎Happy happy birthday baby ko na super ganda🥳🤍 so tanda na ikaw bebe😜chariring. gusto ko lang sabihin na love na love ko ikaw sobra^-^ Wish ko for u baby is good health and sana maging happy ikaw sa birthday mo😙🤍 sorry kung ito lang gift ko muna sa'yo baby, bawi ako po kapag mag kasama na tayo hehe. About sa hindi natin pag uusap baby:( gusto kong humingi ng sorry kung nasasaktan kita minsan o napapa tampo po😞hindi ko gusto makipag away sa'yo po, sana ibati mo na ako baby ko☹️ iloveyouuuu baby and happy birthday ulit po mwaaa!!!💗💗💗  
+      </p>
+      
+       
+        
+    </div>
+  </div>
+
+  <script>
+    function nextPage() {
+      document.getElementById('page1').classList.remove('active');
+      document.getElementById('page2').classList.add('active');
+    }
+  </script>
+</body>
+</html>
